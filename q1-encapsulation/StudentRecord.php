@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 class StudentRecord
 {
-@var array<string, float> 
+/**@var array<string, float> */ 
 private array $scores = [];
 
 public function __construct(public readonly string $studentId,private string $name) {
@@ -29,7 +29,7 @@ return $this->name;
  public function addScore(string $courseCode, float $score): bool
 {
 if (!preg_match('/^[A-Z]{4} \d{3}$/', $courseCode)) {
-         return false
+         return false;
 }
 if ($score < 0 || $score > 100) {
  return false;
@@ -40,6 +40,7 @@ return false;
 
 $this->scores[$courseCode] = $score;
 return true;
+}
 public function getScore(string $courseCode): ?float
 {
 return $this->scores[$courseCode] ?? null;
@@ -78,4 +79,4 @@ default => 'F',
 }
 
  
-}
+

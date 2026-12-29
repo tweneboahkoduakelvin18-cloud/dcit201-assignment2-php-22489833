@@ -26,6 +26,5 @@ class FoodItem extends Product
                         }
 }
 
-        }
-        )
-}
+        
+        
