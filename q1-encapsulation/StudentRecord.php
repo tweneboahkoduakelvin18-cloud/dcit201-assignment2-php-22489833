@@ -1,5 +1,7 @@
 <?php
-
+*NAME:KELVIN TWENEBOAH KODUA AYIMADU
+*STUDENT ID:22489833
+*Question 1:encapsulation
 declare(strict_types=1);
 
 class StudentRecord
