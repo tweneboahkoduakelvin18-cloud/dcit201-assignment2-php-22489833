@@ -1,5 +1,7 @@
 <?php
-
+*NAME:KELVIN TWENEBOAH KODUA AYIMADU
+*STUDENT ID:22489833
+*Question 2:inheritance
 declare(strict_types=1);
 
 require_once 'Product.php';
