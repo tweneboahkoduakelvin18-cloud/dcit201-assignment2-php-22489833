@@ -8,7 +8,7 @@ require_once 'FoodItem.php';
 require_once 'ElectronicItem.php';
 require_once 'SmartPhone.php';
 
-echo "=== Question 2: Campus Shop Products ===" . PHP_EOL . PHP_EOL;
+echo "===  Campus Shop Products ===" . PHP_EOL . PHP_EOL;
 
 $today = '2026-12-28';
 

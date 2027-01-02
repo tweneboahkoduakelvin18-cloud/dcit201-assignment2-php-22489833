@@ -8,19 +8,19 @@ require_once 'ReportExporter.php';
 
 class CsvExporter extends ReportExporter
 {
-    public function getFileExtension(): string
-        {
-                return 'csv';
-                    }
+public function getFileExtension(): string
+{
+return 'csv';
+}
 
-                        protected function formatHeader(array $columns): string
-                            {
-                                    return implode(',', $columns);
-                                        }
+protected function formatHeader(array $columns): string
+{
+return implode(',', $columns);
+}
 
-                                            protected function formatRow(array $row): string
-                                                {
-                                                        return implode(',', array_values($row));
-                                                            }
-                                                            }
+protected function formatRow(array $row): string
+{
+return implode(',', array_values($row));
+}
+}
                                                             

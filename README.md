@@ -30,7 +30,7 @@ Program Output
 
  Question 1 Output
 
-=== Question 1: StudentRecord Tests ===
+===  StudentRecord Tests ===
 
 Created record for: Kwame Mensah (ID: 10987654)
 
@@ -60,7 +60,7 @@ Cannot modify $studentId: Cannot modify readonly property StudentRecord::$studen
 
 Question 2 Output
 
-=== Question 2: Campus Shop Products ===
+===  Campus Shop Products ===
 
 --- Product Summaries ---
 Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expires: 2027-06-30
@@ -83,7 +83,7 @@ Parent class of ElectronicItem: Product
 
 Question 3 Output
 
-=== Question 3: Checkout Payment Methods ===
+=== Checkout Payment Methods ===
 
 Amount: GHS 200.00 | Method: Mobile Money (MTN - 0241234567) | Fee: GHS 2.00 | Total: GHS 202.00
 Amount: GHS 200.00 | Method: Card ending in 9012 | Fee: GHS 5.00 | Total: GHS 205.00
@@ -98,7 +98,7 @@ Rejected: Phone number must be 10 digits starting with 0.
 
 Question 4 Output
 
-=== Question 4: Report Exporters ===
+=== Report Exporters ===
 
 --- CSV Export ---
 Student,Course,Score

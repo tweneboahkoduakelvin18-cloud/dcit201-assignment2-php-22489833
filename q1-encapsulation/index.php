@@ -6,7 +6,7 @@ declare(strict_types=1);
 
 require_once 'StudentRecord.php';
 
-echo "=== Question 1: StudentRecord Tests ===" . PHP_EOL . PHP_EOL;
+echo "===  StudentRecord Tests ===" . PHP_EOL . PHP_EOL;
 
 $student = new StudentRecord('10987654', '  Kwame Mensah  ');
 echo "Created record for: {$student->getName()} (ID: {$student->studentId})" . PHP_EOL . PHP_EOL;
